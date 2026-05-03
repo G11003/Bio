@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioExplora | Biología Humana Avanzada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="logo">Bio<span>Explora</span></div>
+        <div class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#categorias">Módulos</a>
+            <a href="#footer">Referencias</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-container">
+            <h1>Anatomía y Fisiología</h1>
+            <p>Comprende la maquinaria biológica más compleja del universo: de la estructura anatómica a la función celular y su impacto clínico.</p>
+            <a href="#categorias" class="btn-main">Iniciar Exploración</a>
+        </div>
+    </header>
+
+    <!-- Dashboard del Carrusel Coverflow -->
+    <section id="categorias" class="dashboard">
+        <h2 class="title-accent">Sistemas y Aparatos</h2>
+        
+        <div class="carousel-wrapper">
+            <button class="carousel-arrow left-arrow" onclick="moveCarousel(-1)">&#10094;</button>
+            
+            <div class="coverflow-track" id="coverflowTrack">
+                
+                <div class="cover-card">
+                    <div class="card-content">
+                        <div class="card-icon">👁️</div>
+                        <h3>Percepción del Entorno</h3>
+                        <p>Transducción de estímulos externos, barreras biológicas y neurosensibilidad.</p>
+                        <span class="learn-more" onclick="openWindow('percepcion')">Estudiar Módulo →</span>
+                    </div>
+                </div>
+
+                <div class="cover-card">
+                    <div class="card-content">
+                        <div class="card-icon">🦴</div>
+                        <h3>Locomoción</h3>
+                        <p>Biomecánica, remodelación ósea y la teoría del filamento deslizante.</p>
+                        <span class="learn-more" onclick="openWindow('locomocion')">Estudiar Módulo →</span>
+                    </div>
+                </div>
+
+                <div class="cover-card">
+                    <div class="card-content">
+                        <div class="card-icon">🧠</div>
+                        <h3>Autorregulación</h3>
+                        <p>Potenciales de acción, retroalimentación química y defensa inmunitaria.</p>
+                        <span class="learn-more" onclick="openWindow('autorregulacion')">Estudiar Módulo →</span>
+                    </div>
+                </div>
+
+                <div class="cover-card">
+                    <div class="card-content">
+                        <div class="card-icon">🫀</div>
+                        <h3>Intercambio y Transporte</h3>
+                        <p>Hemodinámica, hematosis celular, hidrólisis enzimática y filtración renal.</p>
+                        <span class="learn-more" onclick="openWindow('transporte')">Estudiar Módulo →</span>
+                    </div>
+                </div>
+
+                <div class="cover-card">
+                    <div class="card-content">
+                        <div class="card-icon">🧬</div>
+                        <h3>Reproducción</h3>
+                        <p>Dimorfismo sexual, gametogénesis meiótica y embriología temprana.</p>
+                        <span class="learn-more" onclick="openWindow('reproduccion')">Estudiar Módulo →</span>
+                    </div>
+                </div>
+
+            </div>
+            
+            <button class="carousel-arrow right-arrow" onclick="moveCarousel(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Ventana Modal de Estudio -->
+    <div id="infoWindow" class="modal-window">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeWindow()">Cerrar Módulo ✕</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer con Citas APA 7ma Edición -->
+    <footer id="footer">
+        <div class="footer-grid">
+            <div class="f-col" style="grid-column: span 2;">
+                <h4>Referencias Bibliográficas</h4>
+                <!-- Estilo inline para asegurar la sangría francesa requerida por APA -->
+                <div style="font-size: 0.9rem; color: #a0aec0; line-height: 1.6;">
+                    <p style="padding-left: 2em; text-indent: -2em; margin-bottom: 1rem;">
+                        Hall, J. E., & Hall, M. E. (2021). <i>Guyton y Hall. Tratado de fisiología médica</i> (14.ª ed.). Elsevier.
+                    </p>
+                    <p style="padding-left: 2em; text-indent: -2em; margin-bottom: 1rem;">
+                        Silverthorn, D. U. (2019). <i>Fisiología humana: Un enfoque integrado</i> (8.ª ed.). Editorial Médica Panamericana.
+                    </p>
+                    <p style="padding-left: 2em; text-indent: -2em; margin-bottom: 1rem;">
+                        Tortora, G. J., & Derrickson, B. (2018). <i>Principios de anatomía y fisiología</i> (15.ª ed.). Editorial Médica Panamericana.
+                    </p>
+                </div>
+            </div>
+            <div class="f-col">
+                <h4>Información Académica</h4>
+            <p style="margin-bottom: 5px;"><strong>Integrantes:</strong></p>
+            <ul style="margin-top: 0; padding-left: 20px;">
+                <li>Bautista Hernandez Guadalupe Adanil</li>
+                <li>Cadena Saquedo Miryam Saori</li>
+                <li>De la Cruz Godinez Nesly Ivanna</li>
+                <li>Juarez Triana Valeria</li>
+            </ul>                
+                <p><strong>Mayo 2026</strong></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 BioExplora. Material académico sin fines de lucro.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
